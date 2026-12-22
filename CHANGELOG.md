@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.4 - 2026-12-22
+
+### Changed
+
+- `pytypehint` is accepted from 1.3 up to, not including, 2.0, instead of one
+  exact version, so this library installs next to others that use it.
+
 ## 1.2.3 - 2026-09-29
 
 ### Changed

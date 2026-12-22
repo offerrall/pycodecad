@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 
 [[package]]
@@ -888,7 +888,7 @@ requires-dist = [
     { name = "glfw", specifier = ">=2.7,<3" },
     { name = "moderngl", specifier = ">=5.10,<6" },
     { name = "numpy", specifier = ">=1.26,<3" },
-    { name = "pytypehint", specifier = "==1.2.0" },
+    { name = "pytypehint", specifier = ">=1.3,<2" },
     { name = "slimgui", specifier = ">=0.8.3,<0.9" },
 ]
 
@@ -944,11 +944,11 @@ wheels = [
 
 [[package]]
 name = "pytypehint"
-version = "1.2.0"
+version = "1.3.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/f9/68/bfedead2327c8a2e228de52939757204de6d85b86e22c25e7decec575ada/pytypehint-1.2.0.tar.gz", hash = "sha256:dab4baaa751f8983a421e2c9b63d9d699d4c6ac134327424c301e10a519f2fdb", size = 283928, upload-time = "2026-09-20T22:26:23.703Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/0d/3f931c8fb8d98c5e87186e5a7ad54a1a494b058f77cbb9bc471c300ee0a7/pytypehint-1.3.0.tar.gz", hash = "sha256:44f8ca5961d231d33d4a131ddc40d7a53ec14ff668b4fdc189e734c358fbc576", size = 289243, upload-time = "2026-11-13T03:19:48.261Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7d/67/25a17c5cfd0ee5378869428e6ac3c51a9c1f44f3b758cbdcce4b385c5697/pytypehint-1.2.0-py3-none-any.whl", hash = "sha256:757706baa81ccbd6ff8c9782c2cf97a3671dde588b707e0cf43914d79623dfd4", size = 26414, upload-time = "2026-09-20T22:26:22.3Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/8f/8a41ec6941ef99042178da4497cbcffdf8e9697f8289ed70875af6052e91/pytypehint-1.3.0-py3-none-any.whl", hash = "sha256:90feb2ac9790276bd043825026bc29e349173748982dd033a4f7d89f86fa1c8c", size = 25853, upload-time = "2026-11-13T03:19:46.961Z" },
 ]
 
 [[package]]
